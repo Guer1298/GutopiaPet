@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GutopiaPet — Bienestar digestivo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__item">🐾 Salud intestinal real</div>
+      <span class="topbar__dot"></span>
+      <div class="topbar__item">🚚 Envíos a toda Colombia</div>
+      <span class="topbar__dot"></span>
+      <div class="topbar__item">💬 Asesoría por WhatsApp</div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="#inicio" aria-label="GutopiaPet">
+        <div class="brand__mark">G</div>
+        <div class="brand__text">
+          <div class="brand__name">GutopiaPet</div>
+          <div class="brand__tag">Bienestar digestivo</div>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#inicio" class="nav__link is-active">Inicio</a>
+        <a href="#tienda" class="nav__link">Tienda</a>
+        <a href="#nosotros" class="nav__link">Nosotros</a>
+        <a href="#contacto" class="nav__link">Contacto</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="chip" id="currencyBtn" type="button" aria-label="Moneda">
+          COP $
+        </button>
+
+        <button class="cartBtn" id="cartBtn" type="button" aria-label="Carrito">
+          🛒
+          <span class="cartBadge" id="cartBadge">0</span>
+        </button>
+
+        <button class="menuBtn" id="menuBtn" type="button" aria-label="Abrir menú">
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <!-- MOBILE MENU -->
+    <div class="mobileNav" id="mobileNav" aria-hidden="true">
+      <a href="#inicio" class="mobileNav__link">Inicio</a>
+      <a href="#tienda" class="mobileNav__link">Tienda</a>
+      <a href="#nosotros" class="mobileNav__link">Nosotros</a>
+      <a href="#contacto" class="mobileNav__link">Contacto</a>
+    </div>
+  </header>
+
+  <!-- HERO / SLIDER -->
+  <main id="inicio">
+    <section class="hero" aria-label="Destacado Gutopia Pet">
+  <div class="hero__slides" id="heroSlides">
+
+    <!-- Slide 1 -->
+    <article class="hero__slide is-active" data-title="Kéfir sin azúcar">
+      <div class="hero__media">
+        <img
+          src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=2400&q=70"
+          width="2400" height="1350"
+          alt="Perro feliz en casa"
+          fetchpriority="high"
+          decoding="async"
+        />
+      </div>
+
+      <div class="container hero__content">
+        <p class="hero__eyebrow">Microbiota • Probióticos • Bienestar</p>
+
+        <h1 class="hero__title">
+          Kéfir para mascotas <span class="u-soft">sin azúcar</span>
+        </h1>
+
+        <p class="hero__subtitle">
+          Digestión más estable, defensas más fuertes y energía diaria. Rutina fácil para perros y gatos.
+        </p>
+
+        <ul class="hero__bullets" aria-label="Beneficios principales">
+          <li>✅ Apoya la microbiota intestinal</li>
+          <li>✅ Ideal para sensibilidad digestiva</li>
+          <li>✅ Envíos a toda Colombia</li>
+        </ul>
+
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#tienda">Ver productos</a>
+          <a class="btn btn--ghost" href="#contacto">Pedir asesoría</a>
+        </div>
+
+        <div class="hero__trust" aria-label="Confianza">
+          <div class="trustCard">
+            <div class="trustCard__icon" aria-hidden="true">🧪</div>
+            <div class="trustCard__text">
+              <div class="trustCard__title">Ingredientes reales</div>
+              <div class="trustCard__desc">Fermentación cuidada</div>
+            </div>
+          </div>
+          <div class="trustCard">
+            <div class="trustCard__icon" aria-hidden="true">🥄</div>
+            <div class="trustCard__text">
+              <div class="trustCard__title">Dosis simple</div>
+              <div class="trustCard__desc">Rutina diaria fácil</div>
+            </div>
+          </div>
+          <div class="trustCard">
+            <div class="trustCard__icon" aria-hidden="true">🚚</div>
+            <div class="trustCard__text">
+              <div class="trustCard__title">Envíos</div>
+              <div class="trustCard__desc">A toda Colombia</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Slide 2 -->
+    <article class="hero__slide" data-title="Para gatitos">
+      <div class="hero__media">
+        <img
+          src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=2400&q=70"
+          width="2400" height="1350"
+          alt="Gato descansando en un ambiente cálido"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+      <div class="container hero__content">
+        <p class="hero__eyebrow">Rutina digestiva para gatos</p>
+        <h2 class="hero__title">Menos malestar, <span class="u-soft">más calma</span></h2>
+        <p class="hero__subtitle">
+          Acompaña cambios de alimento, sensibilidad y episodios de estrés con soporte intestinal.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#tienda">Explorar tienda</a>
+          <a class="btn btn--ghost" href="#faq">Ver FAQ</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Slide 3 -->
+    <article class="hero__slide" data-title="Rutina diaria">
+      <div class="hero__media">
+        <img
+          src="https://images.unsplash.com/photo-1530281700549-e82e7bf110d6?auto=format&fit=crop&w=2400&q=70"
+          width="2400" height="1350"
+          alt="Perro con su dueña en casa, momento de cuidado"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+      <div class="container hero__content">
+        <p class="hero__eyebrow">Hábitos que sí se sostienen</p>
+        <h2 class="hero__title">Rutina fácil en <span class="u-soft">30 segundos</span></h2>
+        <p class="hero__subtitle">
+          Te guiamos con dosis según tamaño y objetivos. Cero complicaciones.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#dosis">Ver guía de dosis</a>
+          <a class="btn btn--ghost" href="#contacto">Hablar con un asesor</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Slide 4 -->
+    <article class="hero__slide" data-title="Sensibilidad digestiva">
+      <div class="hero__media">
+        <img
+          src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=2400&q=70"
+          width="2400" height="1350"
+          alt="Perro en descanso, ambiente tranquilo"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+      <div class="container hero__content">
+        <p class="hero__eyebrow">Soporte intestinal</p>
+        <h2 class="hero__title">Para pancitas <span class="u-soft">sensibles</span></h2>
+        <p class="hero__subtitle">
+          Ideal si tu peludito tiene episodios digestivos recurrentes o cambios frecuentes en la dieta.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#tienda">Ver opciones</a>
+          <a class="btn btn--ghost" href="#faq">Preguntas comunes</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Slide 5 -->
+    <article class="hero__slide" data-title="Envíos Colombia">
+      <div class="hero__media">
+        <img
+          src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=2400&q=70"
+          width="2400" height="1350"
+          alt="Perro y gato juntos en casa"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+      <div class="container hero__content">
+        <p class="hero__eyebrow">Compra segura</p>
+        <h2 class="hero__title">Recíbelo en casa <span class="u-soft">rápido</span></h2>
+        <p class="hero__subtitle">
+          Envíos a toda Colombia. Empaque cuidado y soporte por WhatsApp.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#tienda">Comprar ahora</a>
+          <a class="btn btn--ghost" href="#contacto">WhatsApp</a>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+  <button class="hero__nav hero__nav--prev" id="heroPrev" aria-label="Anterior">‹</button>
+  <button class="hero__nav hero__nav--next" id="heroNext" aria-label="Siguiente">›</button>
+
+  <div class="hero__dots" id="heroDots" aria-label="Indicadores del carrusel"></div>
+</section>
+
+
+    <!-- TRENDING / TIENDA -->
+    <section class="section" id="tienda" aria-labelledby="tienda-title">
+  <div class="container">
+    <header class="section__head">
+      <div>
+        <h2 class="section__title" id="tienda-title">En tendencia</h2>
+        <p class="section__subtitle">Lo más pedido para cuidar pancita y defensas, con rutina fácil.</p>
+      </div>
+
+      <div class="section__tools" role="group" aria-label="Filtros de la tienda">
+        <div class="segmented" aria-label="Filtrar por especie">
+          <button class="segmented__btn is-active" type="button" data-filter="all">Todos</button>
+          <button class="segmented__btn" type="button" data-filter="dog">Perros</button>
+          <button class="segmented__btn" type="button" data-filter="cat">Gatos</button>
+        </div>
+
+        <label class="search" aria-label="Buscar productos">
+          <span class="search__icon">⌕</span>
+          <input id="productSearch" type="search" placeholder="Buscar: kéfir, pack, rutina…" autocomplete="off" />
+        </label>
+      </div>
+    </header>
+
+    <div class="trendRow">
+      <div class="trendBar">
+        <button class="trendPill" type="button" aria-label="En tendencia">
+          ● En tendencia
+        </button>
+
+        <div class="chipRow" aria-label="Filtrar por beneficio">
+          <button class="chip is-active" type="button" data-benefit="all">Todo</button>
+          <button class="chip" type="button" data-benefit="digestion">Digestión</button>
+          <button class="chip" type="button" data-benefit="defensas">Defensas</button>
+          <button class="chip" type="button" data-benefit="estres">Estrés</button>
+        </div>
+      </div>
+
+      <div class="productGrid" id="productGrid">
+        <!-- Product 1 -->
+        <article class="productCard"
+          data-species="dog"
+          data-benefits="digestion,defensas"
+          data-title="Kéfir Gutopia (250ml)"
+          data-price="25900">
+          <div class="productCard__img">
+            <img src="https://images.unsplash.com/photo-1598133894008-61f7fdb8cc3a?auto=format&fit=crop&w=1200&q=70"
+                 alt="Botella de kéfir para mascotas Gutopia" loading="lazy" />
+            <div class="badges" aria-hidden="true">
+              <span class="badge badge--primary">Sin azúcar</span>
+              <span class="badge">Bestseller</span>
+            </div>
+          </div>
+
+          <div class="productCard__body">
+            <h3 class="productCard__title">Kéfir Gutopia (250ml)</h3>
+            <p class="productCard__meta">Probiótico natural • Rutina diaria fácil</p>
+
+            <ul class="productCard__bullets" aria-label="Beneficios clave">
+              <li>Apoya digestión</li>
+              <li>Mejora defensas</li>
+              <li>Más energía</li>
+            </ul>
+
+            <div class="productCard__price" aria-label="Precio">
+              <span class="priceNow">$25.900</span>
+              <span class="priceWas">$32.900</span>
+              <span class="priceSave" aria-label="Ahorro">Ahorra 21%</span>
+            </div>
+
+            <div class="productCard__actions">
+              <div class="qty" aria-label="Cantidad">
+                <button class="qty__btn" type="button" data-qty="minus" aria-label="Disminuir">−</button>
+                <input class="qty__input" type="number" min="1" value="1" inputmode="numeric" aria-label="Cantidad" />
+                <button class="qty__btn" type="button" data-qty="plus" aria-label="Aumentar">+</button>
+              </div>
+
+              <button class="btn btn--primary addToCart"
+                data-product="Kéfir Gutopia (250ml)"
+                data-price="25900">
+                Agregar
+              </button>
+
+              <button class="btn btn--soft quickView" type="button"
+                data-desc="Kéfir artesanal para mascotas, fermentado cuidadosamente. Ideal para cambios de alimento o sensibilidad digestiva."
+                data-ingredients="Fermento natural, cultivos vivos (sin azúcar, sin conservantes)."
+                data-use="Inicia con 1–2 cucharaditas y ajusta según peso.">
+                Ver
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="productCard"
+          data-species="dog"
+          data-benefits="digestion,defensas,estres"
+          data-title="Pack Rutina 7 días"
+          data-price="69900">
+          <div class="productCard__img">
+            <img src="https://images.unsplash.com/photo-1601758125946-6ec2ef64daf8?auto=format&fit=crop&w=1200&q=70"
+                 alt="Perro con suplemento natural" loading="lazy" />
+            <div class="badges" aria-hidden="true">
+              <span class="badge badge--primary">Recomendado</span>
+            </div>
+          </div>
+
+          <div class="productCard__body">
+            <h3 class="productCard__title">Pack Rutina 7 días</h3>
+            <p class="productCard__meta">Digestión + defensas • Plan guiado</p>
+
+            <ul class="productCard__bullets" aria-label="Beneficios clave">
+              <li>Rutina lista</li>
+              <li>Mejor tolerancia</li>
+              <li>Soporte inmune</li>
+            </ul>
+
+            <div class="productCard__price" aria-label="Precio">
+              <span class="priceNow">$69.900</span>
+              <span class="priceWas">$79.900</span>
+              <span class="priceSave">Ahorra 13%</span>
+            </div>
+
+            <div class="productCard__actions">
+              <div class="qty" aria-label="Cantidad">
+                <button class="qty__btn" type="button" data-qty="minus" aria-label="Disminuir">−</button>
+                <input class="qty__input" type="number" min="1" value="1" inputmode="numeric" aria-label="Cantidad" />
+                <button class="qty__btn" type="button" data-qty="plus" aria-label="Aumentar">+</button>
+              </div>
+
+              <button class="btn btn--primary addToCart" data-product="Pack Rutina 7 días" data-price="69900">
+                Agregar
+              </button>
+
+              <button class="btn btn--soft quickView" type="button"
+                data-desc="Plan de 7 días para estabilizar pancita y apoyar defensas. Ideal para mascotas sensibles."
+                data-ingredients="Kéfir + guía de uso."
+                data-use="Sigue la guía diaria según el peso.">
+                Ver
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="productCard"
+          data-species="cat"
+          data-benefits="digestion,estres"
+          data-title="Kéfir para gatos (250ml)"
+          data-price="27900">
+          <div class="productCard__img">
+            <img src="https://images.unsplash.com/photo-1548681528-6a5c45b66b42?auto=format&fit=crop&w=1200&q=70"
+                 alt="Gato relajado en casa" loading="lazy" />
+            <div class="badges" aria-hidden="true">
+              <span class="badge badge--primary">Suave</span>
+              <span class="badge">Para sensibilidad</span>
+            </div>
+          </div>
+
+          <div class="productCard__body">
+            <h3 class="productCard__title">Kéfir para gatos (250ml)</h3>
+            <p class="productCard__meta">Suave • Ideal para pancita sensible</p>
+
+            <ul class="productCard__bullets" aria-label="Beneficios clave">
+              <li>Digestión suave</li>
+              <li>Menos estrés</li>
+              <li>Mejor apetito</li>
+            </ul>
+
+            <div class="productCard__price" aria-label="Precio">
+              <span class="priceNow">$27.900</span>
+              <span class="priceWas">$34.900</span>
+              <span class="priceSave">Ahorra 20%</span>
+            </div>
+
+            <div class="productCard__actions">
+              <div class="qty" aria-label="Cantidad">
+                <button class="qty__btn" type="button" data-qty="minus" aria-label="Disminuir">−</button>
+                <input class="qty__input" type="number" min="1" value="1" inputmode="numeric" aria-label="Cantidad" />
+                <button class="qty__btn" type="button" data-qty="plus" aria-label="Aumentar">+</button>
+              </div>
+
+              <button class="btn btn--primary addToCart" data-product="Kéfir para gatos (250ml)" data-price="27900">
+                Agregar
+              </button>
+
+              <button class="btn btn--soft quickView" type="button"
+                data-desc="Versión suave pensada para gatos. Apoya digestión y calma en cambios de rutina."
+                data-ingredients="Fermento natural + cultivos vivos."
+                data-use="Inicia con pequeñas porciones y aumenta gradualmente.">
+                Ver
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="note">
+        *Si tu mascota tiene condición médica, consulta con tu veterinario. Inicia siempre con dosis pequeñas.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Modal Quick View -->
+<div class="modal" id="productModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal__overlay" data-close="true"></div>
+  <div class="modal__panel" role="document">
+    <button class="modal__close" type="button" aria-label="Cerrar" data-close="true">✕</button>
+
+    <h3 class="modal__title" id="modalTitle">Producto</h3>
+    <p class="modal__desc" id="modalDesc"></p>
+
+    <div class="modal__grid">
+      <div class="modal__box">
+        <h4>Ingredientes</h4>
+        <p id="modalIngredients"></p>
+      </div>
+      <div class="modal__box">
+        <h4>Cómo usar</h4>
+        <p id="modalUse"></p>
+      </div>
+    </div>
+
+    <div class="modal__actions">
+      <a class="btn btn--primary" href="#contacto">Pedir asesoría</a>
+      <button class="btn btn--soft" type="button" data-close="true">Volver</button>
+    </div>
+  </div>
+</div>
+
+    <!-- NOSOTROS -->
+    <div class="about">
+
+  <!-- Story header -->
+  <div class="aboutHero">
+    <p class="kicker">Nuestra historia</p>
+    <h2 class="section__title">¿Por qué nació Gutopia?</h2>
+
+    <p class="section__subtitle">
+      Todo empezó con una pregunta simple:
+      <strong>¿por qué mi peludito come bien pero no se siente bien?</strong>
+      Ahí entendimos algo clave:
+      <strong>la salud empieza en el intestino</strong>.
+    </p>
+  </div>
+
+  <!-- Visual story -->
+  <div class="aboutVisual">
+    <img
+      src="https://images.pexels.com/photos/3433368/pexels-photo-3433368.jpeg"
+      alt="Perro descansando tranquilo en casa"
+      loading="lazy"
+    />
+    <div class="aboutVisual__overlay">
+      <p>
+        Gutopia nace para convertir la preocupación diaria
+        en una <strong>rutina simple, natural y acompañada</strong>.
+      </p>
+    </div>
+  </div>
+
+  <!-- Value cards -->
+  <div class="valueGrid">
+
+    <article class="valueCard">
+      <img src="https://images.pexels.com/photos/14592078/pexels-photo-14592078.jpeg"
+           alt="Perro tranquilo y saludable" />
+      <h3>Microbiota primero</h3>
+      <p>Cuando el intestino está bien, se nota en defensas, piel y energía.</p>
+    </article>
+
+    <article class="valueCard">
+      <img src="https://images.pexels.com/photos/126407/pexels-photo-126407.jpeg"
+           alt="Gato relajado en casa" />
+      <h3>Fresco y cuidado</h3>
+      <p>Ingredientes reales y procesos simples que priorizan confianza.</p>
+    </article>
+
+    <article class="valueCard">
+      <img src="https://images.pexels.com/photos/8498840/pexels-photo-8498840.jpeg"
+           alt="Dueño cuidando a su mascota" />
+      <h3>Guía clara de dosis</h3>
+      <p>Te acompañamos según peso, edad y objetivo.</p>
+    </article>
+
+  </div>
+
+  <!-- Timeline -->
+  <div class="routineFlow">
+    <div><strong>Día 1–3</strong><span>Adaptación suave</span></div>
+    <div><strong>Semana 1</strong><span>Menos malestar</span></div>
+    <div><strong>Semana 2+</strong><span>Bienestar estable</span></div>
+  </div>
+
+</div>
+
+
+
+    <!-- TESTIMONIOS -->
+   <section class="section" id="testimonios" aria-labelledby="testimonios-title">
+  <div class="container">
+
+    <header class="section__head section__head--center">
+      <p class="kicker">Experiencias reales</p>
+      <h2 class="section__title" id="testimonios-title">
+        Lo que sienten otros cuidadores
+      </h2>
+      <p class="section__subtitle">
+        No son promesas. Son cambios reales en rutinas reales.
+      </p>
+    </header>
+
+    <div class="testimonialGrid testimonialGrid--featured">
+
+      <article class="testimonial testimonial--withImage">
+        <div class="testimonial__media">
+          <img src="https://images.pexels.com/photos/20722116/pexels-photo-20722116.jpeg"
+               alt="Perro tranquilo con su dueña" />
+        </div>
+
+        <div class="testimonial__content">
+          <p class="testimonial__quote">
+            “A los <strong>3 días</strong> ya estaba más estable del estómago.
+            <strong>Volví a estar tranquila</strong>.”
+          </p>
+
+          <div class="testimonial__meta">
+            <span class="avatar"></span>
+            <div>
+              <strong>Ana</strong>
+              <span class="muted">Bogotá • Gato </span>
+            </div>
+          </div>
+
+          <span class="testimonial__tag">Digestión</span>
+        </div>
+      </article>
+
+      <article class="testimonial">
+        <p class="testimonial__quote">
+          “Mi gatita comía muy poco.
+          Con la rutina <strong>mejoró el apetito y la energía</strong>.”
+        </p>
+
+        <div class="testimonial__meta">
+          <span class="avatar">🐱</span>
+          <div>
+            <strong>Camila</strong>
+            <span class="muted">Medellín • gata adulta</span>
+          </div>
+        </div>
+
+        <span class="testimonial__tag">Apetito & energía</span>
+      </article>
+
+      <article class="testimonial">
+        <p class="testimonial__quote">
+          “Lo que más me gustó fue que
+          <strong>no me dejaron solo</strong>.
+          Me explicaron todo.”
+        </p>
+
+        <div class="testimonial__meta">
+          <span class="avatar">🐾</span>
+          <div>
+            <strong>Juan</strong>
+            <span class="muted">Cali • primerizo</span>
+          </div>
+        </div>
+
+        <span class="testimonial__tag">Acompañamiento</span>
+      </article>
+
+    </div>
+
+    <div class="testimonialCTA testimonialCTA--soft">
+      <p>
+        Cada mascota es diferente.
+        <strong>Si tienes dudas, te acompañamos.</strong>
+      </p>
+      <a class="btn btn--primary" href="#contacto">
+        Hablar por WhatsApp
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="section section--alt" id="faq">
+  <div class="container">
+
+    <header class="section__head section__head--center">
+      <h2 class="section__title">Preguntas frecuentes</h2>
+      <p class="section__subtitle">
+        Lo básico para decidir con tranquilidad.
+      </p>
+    </header>
+
+    <div class="faq faq--calm">
+
+      <details class="faqItem">
+        <summary>¿Qué es el kéfir para mascotas?</summary>
+        <p>
+          Es un fermentado natural con microorganismos beneficiosos.
+          En Gutopia lo usamos para apoyar digestión, defensas y bienestar general.
+        </p>
+      </details>
+
+      <details class="faqItem">
+        <summary>¿Cada cuánto se lo doy?</summary>
+        <p>
+          Generalmente una dosis diaria.
+          Ajustamos según peso, edad y objetivo.
+        </p>
+      </details>
+
+      <details class="faqItem">
+        <summary>¿Puedo usarlo si está cambiando de alimento?</summary>
+        <p>
+          Sí, suele ser un buen momento para acompañar la transición.
+          Si hay una condición clínica, recomendamos consultar primero.
+        </p>
+      </details>
+
+    </div>
+
+  </div>
+</section>
+
+
+   <!-- CONTACTO -->
+<!-- CONTACTO (IMPACT) -->
+<section class="contactHero" id="contacto" aria-labelledby="contacto-title">
+  <div class="container contactHero__grid">
+
+    <!-- Izquierda -->
+    <div class="contactHero__copy">
+      <p class="kicker kicker--pill">Hablemos</p>
+
+      <h2 class="contactHero__title" id="contacto-title">
+        Te acompañamos a que tu peludito <span class="u-accent">vuelva a estar bien</span>
+      </h2>
+
+      <p class="contactHero__lead">
+        No es solo comprar. Es <strong>hacer la rutina correctamente</strong> (dosis, objetivo y adaptación).
+        Si me cuentas el caso, te guiamos para que empieces con confianza.
+      </p>
+
+      <div class="contactHero__cards">
+        <article class="assistCard" aria-label="Asesoría por WhatsApp">
+          <div class="assistCard__icon" aria-hidden="true">📲</div>
+          <div class="assistCard__body">
+            <h3 class="assistCard__title">Asesoría por WhatsApp</h3>
+            <p class="assistCard__desc">
+              Te respondemos rápido y te guiamos según el objetivo:
+              <strong>digestión</strong>, <strong>defensas</strong> o <strong>estrés</strong>.
+            </p>
+
+            <ul class="assistList" aria-label="Qué te ayudamos a hacer">
+              <li><span class="assistList__dot">✓</span> Dosis según peso y edad</li>
+              <li><span class="assistList__dot">✓</span> Qué producto elegir</li>
+              <li><span class="assistList__dot">✓</span> Cómo iniciar la rutina (día 1–3)</li>
+            </ul>
+
+            <div class="assistActions">
+              <button class="btn btn--primary btn--full" id="waBtn" type="button">
+                <span class="btn__icon" aria-hidden="true">💬</span>
+                Escribir por WhatsApp
+              </button>
+
+              <p class="assistMicro">
+                <span class="pulseDot" aria-hidden="true"></span>
+                Tiempo de respuesta promedio: <strong>menos de 15 minutos</strong>.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <article class="trustStrip" aria-label="Confianza Gutopia">
+          <div class="trustStrip__item">
+            <span class="trustStrip__icon" aria-hidden="true">🧪</span>
+            <div>
+              <strong>Ingredientes reales</strong>
+              <p class="muted">Sin azúcar • sin adivinar</p>
+            </div>
+          </div>
+          <div class="trustStrip__item">
+            <span class="trustStrip__icon" aria-hidden="true">📦</span>
+            <div>
+              <strong>Envíos en Colombia</strong>
+              <p class="muted">Coordinación directa</p>
+            </div>
+          </div>
+          <div class="trustStrip__item">
+            <span class="trustStrip__icon" aria-hidden="true">🫶</span>
+            <div>
+              <strong>Acompañamiento</strong>
+              <p class="muted">Objetivo: digestión/defensas/estrés</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- Derecha -->
+    <aside class="orderCard" aria-label="Resumen de tu pedido">
+      <header class="orderCard__head">
+        <h3 class="orderCard__title">Resumen de tu pedido</h3>
+        <p class="orderCard__desc">
+          MVP: el carrito se guarda solo durante esta sesión.
+          <span class="muted">El pago y envío se coordinan por WhatsApp.</span>
+        </p>
+      </header>
+
+      <div class="orderCard__summary">
+        <div class="sumRow">
+          <span class="muted">Productos</span>
+          <strong id="sumItems">0</strong>
+        </div>
+        <div class="sumRow">
+          <span class="muted">Total estimado</span>
+          <strong id="sumTotal">$0</strong>
+        </div>
+      </div>
+
+      <!-- Lista renderizada por JS (opcional pero pro) -->
+      <div class="orderItems" id="orderItems" aria-label="Productos en tu carrito">
+        <p class="muted small">Aún no has agregado productos.</p>
+      </div>
+
+      <div class="orderCard__actions">
+        <button class="btn btn--primary btn--full" id="sendOrderWA" type="button">
+          <span class="btn__icon" aria-hidden="true">🟢</span>
+          Enviar pedido por WhatsApp
+        </button>
+        <button class="btn btn--soft btn--full" id="clearCart" type="button">Vaciar carrito</button>
+      </div>
+
+      <p class="orderHint">
+        Tip: si me dices <strong>peso</strong> y <strong>objetivo</strong>, te ajusto la dosis.
+      </p>
+    </aside>
+
+  </div>
+</section>
+
+
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="muted">© <span id="year"></span> GutopiaPet • Hecho con amor por los peluditos 🐾</div>
+      <div class="footer__links">
+        <a href="#tienda">Tienda</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
